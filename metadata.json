@@ -1,0 +1,5 @@
+{
+  "name": "OpenTorsion",
+  "description": "Torsional vibration finite element modeling, modal eigenmode analysis, forced harmonic response, and time-stepping powertrain simulation.",
+  "requestFramePermissions": []
+}
